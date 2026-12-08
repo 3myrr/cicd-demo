@@ -1,6 +1,7 @@
 import unittest
 
-from chapter4.hello import hello
+import hello
+
 
 class TestHello(unittest.TestCase):
     def test_say_hello(self):

@@ -1,0 +1,15 @@
+name: customs demo
+on: [push]
+
+jobs:
+    builds:
+        runs-on: ubuntu-latest
+
+        steps:
+            - name: Checkout code
+              uses: actions/checkout@v2
+
+            - name: hello world custom action
+              uses: 3myrr/custom_actions@main
+              with:
+                who-to-greet: 'Everyone'
